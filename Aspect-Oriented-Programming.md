@@ -1,0 +1,1 @@
+Aspect Oriented Programming is one of the features that Spring provides , also it is a model of programming itself. Before moving into the concept of AOP it is important to understand what problems are solved by AOP. 
