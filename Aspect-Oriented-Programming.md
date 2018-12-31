@@ -2,6 +2,10 @@ Aspect Oriented Programming is one of the features that Spring provides , also i
 
 ![](https://github.com/dineshnamal/spring3xExamples/blob/master/images/AOP.png)
 
+The problem in the functional programming if the design become too complex this graph become a one with more functions , inter dependencies become messy. 
+  
+In Object Oriented programming not think about functions but think about entities. Can define encapsulated entities , can design more cleaner design with separations of concern.  
+
 
 
 
