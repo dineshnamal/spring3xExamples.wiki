@@ -8,5 +8,7 @@ In Object Oriented programming not think about functions but think about entitie
 
 ![](https://github.com/dineshnamal/spring3xExamples/blob/master/images/OOP.png)
 
+As appear in the figure -3 lets consider how to Handle common methods like Logging , security across different entities. 
+ 
 
 
