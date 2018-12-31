@@ -10,5 +10,7 @@ In Object Oriented programming not think about functions but think about entitie
 
 As appear in the figure -3 lets consider how to Handle common methods like Logging , security across different entities. 
  
+![](https://github.com/dineshnamal/spring3xExamples/blob/master/images/LogMsg.png)
 
-
+If required to implement LogMessage where it prints logging message needs to be incorporated in all the entities. One solution would be seperate the common method and call the method whenever required by whatever entity in the project. 
+ 
