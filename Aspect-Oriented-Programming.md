@@ -12,5 +12,6 @@ As appear in the figure -3 lets consider how to Handle common methods like Loggi
  
 ![](https://github.com/dineshnamal/spring3xExamples/blob/master/images/LogMsg.png)
 
-If required to implement LogMessage where it prints logging message needs to be incorporated in all the entities. One solution would be separate the common method and call the method whenever required by whatever entity in the project. 
- ![](https://github.com/dineshnamal/spring3xExamples/blob/master/images/Logger.png)
+It is required to implement LogMessage in all the entities which needs to print Logging message. One solution would be separate the common method and call the method whenever required by whatever entity in the project. As illustrated in the figure-4 have a selerate Logger class ,if A , B , C entities needs to print call LogMessage via Logger Object reference.
+ ![](https://github.com/dineshnamal/spring3xExamples/blob/master/images/Logger.png). The solution is acceptable but there are few problems. 
+
