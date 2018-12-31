@@ -12,5 +12,5 @@ As appear in the figure -3 lets consider how to Handle common methods like Loggi
  
 ![](https://github.com/dineshnamal/spring3xExamples/blob/master/images/LogMsg.png)
 
-If required to implement LogMessage where it prints logging message needs to be incorporated in all the entities. One solution would be seperate the common method and call the method whenever required by whatever entity in the project. 
- 
+If required to implement LogMessage where it prints logging message needs to be incorporated in all the entities. One solution would be separate the common method and call the method whenever required by whatever entity in the project. 
+ ![](https://github.com/dineshnamal/spring3xExamples/blob/master/images/Logger.png)
