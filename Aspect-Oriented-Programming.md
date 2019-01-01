@@ -3,6 +3,11 @@ Aspect Oriented Programming is one of the features that Spring provides , also i
 ![](https://github.com/dineshnamal/spring3xExamples/blob/master/images/AOP.png)
 
 The problem in the functional programming if the design become too complex this graph become a one with more functions , inter dependencies become messy. 
+
+In lot of situations you have cross cutting concerns. Cross cutting concern means Objects concern different other objects in the business domain. Some functionality not part of the problem domain but infrastructure , security , transaction. 
+* Security
+* Transaction 
+* Logging   
   
 In Object Oriented programming not think about functions but think about entities. Can define encapsulated entities , can design more cleaner design with separations of concern.  
 
@@ -21,3 +26,5 @@ It is required to implement LogMessage in all the entities which needs to print 
 2. Code still required to do in all methods. Have removed the method but the unable to remove the method call 
 
 3. Cannot all be changed at once. If need to change some methods calling different log method has to apply changes in all required entities. 
+
+To Solve these problems can use Aspect Oriented Programming.Instead of creating a new Logging Class , create a Logging Aspect. 
