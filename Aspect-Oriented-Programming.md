@@ -27,4 +27,6 @@ It is required to implement LogMessage in all the entities which needs to print 
 
 3. Cannot all be changed at once. If need to change some methods calling different log method has to apply changes in all required entities. 
 
-To Solve these problems can use Aspect Oriented Programming.Instead of creating a new Logging Class , create a Logging Aspect. 
+To Solve these problems can use Aspect Oriented Programming.Instead of creating a new Logging Class , create a Logging Aspect. Login Aspect is similar to special class. 
+
+![](https://github.com/dineshnamal/spring3xExamples/blob/master/images/LoggerAspect.png)
