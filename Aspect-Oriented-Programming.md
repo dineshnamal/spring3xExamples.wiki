@@ -30,5 +30,4 @@ It is required to implement LogMessage in all the entities which needs to print 
 To Solve these problems can use Aspect Oriented Programming.Instead of creating a new Logging Class , create a Logging Aspect. Login Aspect is similar to special class. 
 
 ![](https://github.com/dineshnamal/spring3xExamples/blob/master/images/AspectsLoggingTransaction.png)
-
 The Aspect will not be referenced in the code , in A , B , C entities. Instead define a Aspect configurations which objects , methods should Aspect appears. 
