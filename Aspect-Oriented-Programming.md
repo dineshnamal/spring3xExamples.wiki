@@ -35,4 +35,7 @@ The Aspect will not be referenced in the code , in A , B , C entities. Instead d
 
 **Wrapping Aspects around methods** 
 
-Can configure Aspects before , after execution of target methods. 
+Can configure Aspects before , after execution of target methods. Two main steps in AOP
+1. Write Aspects
+2. Configure where the aspects apply
+
