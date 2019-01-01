@@ -29,4 +29,4 @@ It is required to implement LogMessage in all the entities which needs to print 
 
 To Solve these problems can use Aspect Oriented Programming.Instead of creating a new Logging Class , create a Logging Aspect. Login Aspect is similar to special class. 
 
-![](https://github.com/dineshnamal/spring3xExamples/blob/master/images/LoggerAspect.png)
+![](https://github.com/dineshnamal/spring3xExamples/blob/master/images/Aspects.png)
